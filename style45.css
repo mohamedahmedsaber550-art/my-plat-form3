@@ -1,0 +1,19 @@
+.login-container {
+  background: #E0F2FE;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.login-form button {
+  background-color: #1E3A8A;
+  color: white;
+}

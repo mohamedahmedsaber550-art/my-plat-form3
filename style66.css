@@ -1,0 +1,9 @@
+body{margin:0;font-family:"Cairo",sans-serif}
+header{background:#004aad;color:#fff;padding:10px;text-align:center}
+nav a{color:#fff;margin:0 10px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.home{background:#e3f2fd;min-height:100vh;padding:20px}
+.courses{background:#f1f8e9;min-height:100vh;padding:20px}
+.login{background:#fce4ec;min-height:100vh;padding:20px}
+.contact{background:#fff3e0;min-height:100vh;padding:20px}
+.card{background:#fff;padding:15px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.1)}
